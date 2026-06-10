@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="myfunction()">try it</button>
+    <h2 id="result"></h2>
+    <script>
+        function myfunction(){
+            var x=5
+            var y=9
+            var z=eval("x+y")+"<br>"//14
+            var t=eval("2*3")+"<br>"//6
+            var e=eval("y-x")+"<br>"//4
+            var o=z+t+e
+            document.getElementById("result").innerHTML=o
+        }
+    </script>
+</body>
+</html>
